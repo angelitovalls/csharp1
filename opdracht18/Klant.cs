@@ -4,7 +4,7 @@
     {
         private int id;
         private string naam;
-        private int telefoonnummer;
+        private string telefoonnummer;
 
         public int Id
         {
@@ -18,7 +18,7 @@
             set { naam = value; }
         }
 
-        public int Telefoonnummer
+        public string Telefoonnummer
         {
             get { return telefoonnummer; }
             set { telefoonnummer = value; }
@@ -62,7 +62,7 @@
         }
     }
 
-    class Program
+    class klant
     {
         static void Main(string[] args)
         {
